@@ -1,0 +1,71 @@
+2026-01-21 11:04:46,864 - INFO - Logger inicializado correctamente
+2026-01-21 11:05:08,220 - INFO - Logger inicializado correctamente
+2026-01-21 11:06:46,203 - INFO - Logger inicializado correctamente
+2026-01-21 11:06:46,203 - INFO - Inicio del proceso de automatización
+2026-01-21 11:06:46,203 - INFO - Leyendo archivo Excel
+2026-01-21 11:06:46,695 - ERROR - Error durante la automatización: 'fecha_postulacion'
+2026-01-21 11:08:38,634 - INFO - Logger inicializado correctamente
+2026-01-21 11:08:38,634 - INFO - Inicio del proceso de automatización
+2026-01-21 11:08:38,635 - INFO - Leyendo archivo Excel
+2026-01-21 11:08:38,983 - ERROR - Error durante la automatización: 'fecha_postulacion'
+2026-01-21 11:08:48,438 - INFO - Logger inicializado correctamente
+2026-01-21 11:08:48,439 - INFO - Inicio del proceso de automatización
+2026-01-21 11:08:48,439 - INFO - Leyendo archivo Excel
+2026-01-21 11:08:48,772 - ERROR - Error durante la automatización: 'fecha_postulacion'
+2026-01-21 11:13:01,814 - INFO - Logger inicializado correctamente
+2026-01-21 11:13:01,814 - INFO - Inicio del proceso de automatización
+2026-01-21 11:13:01,814 - INFO - Leyendo archivo Excel
+2026-01-21 11:13:02,139 - ERROR - Error durante la automatización: No se encontró la columna 'fecha_postulacion' en el Excel
+2026-01-21 11:13:42,783 - INFO - Logger inicializado correctamente
+2026-01-21 11:13:42,783 - INFO - Inicio del proceso de automatización
+2026-01-21 11:13:42,783 - INFO - Leyendo archivo Excel
+2026-01-21 11:13:43,078 - ERROR - Error durante la automatización: No se encontró la columna 'fecha_postulacion' en el Excel
+2026-01-21 11:13:49,406 - INFO - Logger inicializado correctamente
+2026-01-21 11:13:49,407 - INFO - Inicio del proceso de automatización
+2026-01-21 11:13:49,407 - INFO - Leyendo archivo Excel
+2026-01-21 11:13:49,704 - ERROR - Error durante la automatización: No se encontró la columna 'fecha_postulacion' en el Excel
+2026-01-21 11:15:16,502 - INFO - Logger inicializado correctamente
+2026-01-21 11:15:16,503 - INFO - Inicio del proceso de automatización
+2026-01-21 11:15:16,503 - INFO - Leyendo archivo Excel
+2026-01-21 11:16:36,350 - INFO - Logger inicializado correctamente
+2026-01-21 11:16:36,351 - INFO - Inicio del proceso de automatización
+2026-01-21 11:16:36,351 - INFO - Leyendo archivo Excel
+2026-01-21 11:17:39,810 - INFO - Logger inicializado correctamente
+2026-01-21 11:17:39,811 - INFO - Inicio del proceso de automatización
+2026-01-21 11:17:39,811 - INFO - Leyendo archivo Excel
+2026-01-21 11:17:40,119 - INFO - Fechas procesadas correctamente
+2026-01-21 11:17:40,119 - INFO - Archivo Excel procesado correctamente
+2026-01-21 11:17:40,122 - INFO - Postulaciones clasificadas
+2026-01-21 11:17:40,150 - ERROR - Error durante la automatización: 1049 (42000): Unknown database 'postulaciones_db'
+2026-01-21 11:20:23,437 - INFO - Logger inicializado correctamente
+2026-01-21 11:20:23,438 - INFO - Inicio del proceso de automatización
+2026-01-21 11:20:23,438 - INFO - Leyendo archivo Excel
+2026-01-21 11:20:23,782 - INFO - Fechas procesadas correctamente
+2026-01-21 11:20:23,782 - INFO - Archivo Excel procesado correctamente
+2026-01-21 11:20:23,787 - INFO - Postulaciones clasificadas
+2026-01-21 11:20:23,828 - ERROR - Error durante la automatización: 1054 (42S22): Unknown column 'clasificacion' in 'field list'
+2026-01-21 11:20:34,358 - INFO - Logger inicializado correctamente
+2026-01-21 11:20:34,358 - INFO - Inicio del proceso de automatización
+2026-01-21 11:20:34,359 - INFO - Leyendo archivo Excel
+2026-01-21 11:20:34,678 - INFO - Fechas procesadas correctamente
+2026-01-21 11:20:34,678 - INFO - Archivo Excel procesado correctamente
+2026-01-21 11:20:34,681 - INFO - Postulaciones clasificadas
+2026-01-21 11:20:34,705 - ERROR - Error durante la automatización: 1054 (42S22): Unknown column 'clasificacion' in 'field list'
+2026-01-21 11:23:21,133 - INFO - Logger inicializado correctamente
+2026-01-21 11:23:21,133 - INFO - Inicio del proceso de automatización
+2026-01-21 11:23:21,133 - INFO - Leyendo archivo Excel
+2026-01-21 11:23:21,567 - INFO - Fechas procesadas correctamente
+2026-01-21 11:23:21,567 - INFO - Archivo Excel procesado correctamente
+2026-01-21 11:23:21,571 - INFO - Postulaciones clasificadas
+2026-01-21 11:23:21,635 - INFO - Datos guardados en MySQL
+2026-01-21 11:23:21,697 - INFO - Reporte generado correctamente
+2026-01-21 11:23:21,699 - INFO - Proceso finalizado con éxito
+2026-01-21 11:27:27,719 - INFO - Logger inicializado correctamente
+2026-01-21 11:27:27,719 - INFO - Inicio del proceso de automatización
+2026-01-21 11:27:27,719 - INFO - Leyendo archivo Excel
+2026-01-21 11:27:28,050 - INFO - Fechas procesadas correctamente
+2026-01-21 11:27:28,050 - INFO - Archivo Excel procesado correctamente
+2026-01-21 11:27:28,053 - INFO - Postulaciones clasificadas
+2026-01-21 11:27:28,084 - INFO - Datos guardados en MySQL
+2026-01-21 11:27:28,106 - INFO - Reporte generado correctamente
+2026-01-21 11:27:28,108 - INFO - Proceso finalizado con éxito
